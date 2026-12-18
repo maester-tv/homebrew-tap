@@ -1,6 +1,6 @@
 cask "raven" do
-  version "0.11.0"
-  sha256 "fe016046acb3168ee9f77654ad1e2f846a9908b8f722e6dc2477433d61a5aa0d"
+  version "0.11.1"
+  sha256 "e4618524e902f2a94228a42c0563599ee15589a36ceb0a5c068e6915c1183fcd"
 
   url "https://github.com/codebend3r/maester/releases/download/v#{version}/raven-player-#{version}-arm64.dmg"
   name "Raven"
