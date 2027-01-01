@@ -1,6 +1,6 @@
 cask "wren" do
-  version "0.12.2"
-  sha256 "ad27abcc05198ffb597d78743a6de7302caf2c7b9eb410322b494ca5d617eaf0"
+  version "0.12.3"
+  sha256 "f0ef10dac2bd4989193ef09953e3b4b4139dae7fb57b82e5178c054aa650eac4"
 
   url "https://github.com/codebend3r/maester/releases/download/v#{version}/wren-#{version}-arm64.dmg"
   name "Wren"
